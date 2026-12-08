@@ -150,5 +150,11 @@ Lựa chọn: **pgvector trong Postgres sẵn có** (HNSW halfvec + RLS). Chưa 
 6. **Giới hạn của bằng chứng:** PaySim là dữ liệu mô phỏng, bộ sinh chi nhánh là dữ liệu tổng hợp (khớp tỉ lệ gian lận 0,00297 so với 0,00296 và KS log số tiền 0,005 theo `bank-prepare`); Cohere là đoạn văn Wikipedia, chỉ là proxy độ khó; closed loop đánh giá thấp đuôi độ trễ (coordinated omission), trong khi luồng thẻ thật là open loop; 100K vector nằm gọn trong RAM, khác quy mô thật; số đo làm trên laptop Windows + Docker Desktop có hạ xung do nhiệt và client Python chia CPU với VM, nên QPS dao động ~25% giữa các lượt; số Qdrant bị giới hạn phía client; B1b (FAISS) không chạy được trên Windows.
 
 ## Ghi chú dùng AI
+Trong quá trình thực hiện bài lab, em có sử dụng **ChatGPT** như một công cụ hỗ trợ để:
+- Tra cứu và giải thích các khái niệm kỹ thuật liên quan đến bài lab.
+- Hỗ trợ đọc lỗi, phân tích và diễn giải kết quả benchmark.
+- Tham khảo ý kiến về cách đánh giá, so sánh các cấu hình và rà soát lập luận kỹ thuật.
+- Hỗ trợ rà soát câu chữ, cấu trúc và tính nhất quán của báo cáo.
 
+Các số liệu thực nghiệm được đối chiếu với những tệp kết quả do chương trình lab tạo ra trong thư mục `results/`. Cấu hình và kết quả Race được đối chiếu với `race-config.json`, `leaderboard.csv` và `race-attempts.csv`.
 
