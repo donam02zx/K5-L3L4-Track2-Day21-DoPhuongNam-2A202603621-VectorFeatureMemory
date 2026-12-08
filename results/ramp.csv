@@ -1,0 +1,8 @@
+ts,engine,build,params,conc,qps,mean_ms,p50_ms,p95_ms,p99_ms,littles_L,server_cores,throttled_pct,errors
+2026-12-08 00:46:56,pg-hnsw,"m=16,ef_construction=64",ef_search=40,1,460.9,2.17,2.12,3.28,4.73,1.0,0.56,0.0,0
+2026-12-08 00:47:09,pg-hnsw,"m=16,ef_construction=64",ef_search=40,2,992.2,2.02,2.1,2.71,3.33,2.0,1.09,0.0,0
+2026-12-08 00:47:22,pg-hnsw,"m=16,ef_construction=64",ef_search=40,4,1829.1,2.19,2.14,3.13,3.9,4.01,2.36,0.0,0
+2026-12-08 00:47:35,pg-hnsw,"m=16,ef_construction=64",ef_search=40,8,2212.0,3.62,3.28,6.03,8.63,8.01,3.7,0.0,0
+2026-12-08 00:47:48,pg-hnsw,"m=16,ef_construction=64",ef_search=40,16,2195.6,7.29,7.03,11.56,17.56,16.01,3.91,0.0,0
+2026-12-08 00:48:01,pg-hnsw,"m=16,ef_construction=64",ef_search=40,32,2164.4,14.79,13.86,23.15,39.27,32.01,3.89,0.0,0
+2026-12-08 00:48:15,pg-hnsw,"m=16,ef_construction=64",ef_search=40,64,2142.8,29.91,28.24,44.86,80.25,64.09,3.84,0.0,0
